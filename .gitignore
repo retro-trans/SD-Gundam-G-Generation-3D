@@ -1,0 +1,17 @@
+work/source/
+work/output/
+work/ui/
+work/translation/**
+!work/translation/en/
+!work/translation/en/*.en.json
+incoming/
+*.3ds
+__pycache__/
+
+work/playtests/
+*.cia
+*.cst
+*.xdelta
+*.ips
+*.cpk
+*.zip
